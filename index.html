@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Firma - Restauration Rapide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background with Blurred Food Images -->
+    <div class="animated-background">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="gradient-orb orb-4"></div>
+        <div class="gradient-orb orb-5"></div>
+    </div>
+    
+    <!-- Background Blurred Food Images Layer -->
+    <div class="food-background-layer">
+        <div class="blurred-food-img bg-food-1"></div>
+        <div class="blurred-food-img bg-food-2"></div>
+        <div class="blurred-food-img bg-food-3"></div>
+        <div class="blurred-food-img bg-food-4"></div>
+        <div class="blurred-food-img bg-food-5"></div>
+    </div>
+    
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar glass-effect">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-container">
+                    <svg class="logo-svg" width="45" height="45" viewBox="0 0 50 50">
+                        <circle cx="25" cy="25" r="22" fill="none" stroke="#ff7a00" stroke-width="2"/>
+                        <text x="25" y="32" text-anchor="middle" fill="#ff7a00" font-size="20" font-weight="bold" font-family="Georgia, serif">EF</text>
+                    </svg>
+                </div>
+                <span class="logo-text">El Firma</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="active">Accueil</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION WITH FULL BACKGROUND BURGER IMAGE -->
+    <section class="hero-section">
+        <div class="hero-background-image"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content-center">
+                <p class="category">Restaurant de Restauration Rapide</p>
+                <h1 class="hero-title">Des Repas Delicieux<br>Prepares Frais<br>Chaque Jour</h1>
+                <p class="hero-subtitle">Savourez l'excellence dans chaque bouchee</p>
+                <a href="#menu" class="order-now-btn">Voir le Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu-section" id="menu">
+        <div class="menu-container">
+            <div class="menu-header glass-effect">
+                <h2>Notre Menu / قائمتنا</h2>
+                <p class="menu-subtitle">Cliquez sur une categorie pour voir toutes les options disponibles<br>انقر على فئة لرؤية جميع الخيارات المتاحة</p>
+            </div>
+            
+            <!-- Category Cards -->
+            <div class="category-grid">
+                <!-- Burgers Category -->
+                <div class="category-card glass-effect" data-category="burgers">
+                    <div class="category-content">
+                        <h3>Burgers / برغر</h3>
+                        <p>Delicieux burgers au boeuf et poulet<br>برغر لذيذ باللحم والدجاج</p>
+                        <span class="item-count">5 articles</span>
+                    </div>
+                </div>
+
+                <!-- Pizza Category -->
+                <div class="category-card glass-effect" data-category="pizza">
+                    <div class="category-content">
+                        <h3>Pizza / بيتزا</h3>
+                        <p>Pizzas italiennes fraiches<br>بيتزا إيطالية طازجة</p>
+                        <span class="item-count">6 articles</span>
+                    </div>
+                </div>
+
+                <!-- Chicken Category -->
+                <div class="category-card glass-effect" data-category="chicken">
+                    <div class="category-content">
+                        <h3>Poulet / دجاج</h3>
+                        <p>Poulet frit croustillant et grille<br>دجاج مقلي مقرمش ومشوي</p>
+                        <span class="item-count">4 articles</span>
+                    </div>
+                </div>
+
+                <!-- Sides Category -->
+                <div class="category-card glass-effect" data-category="sides">
+                    <div class="category-content">
+                        <h3>Accompagnements / مقبلات</h3>
+                        <p>Frites, rondelles d'oignon et plus<br>بطاطس مقلية وحلقات البصل والمزيد</p>
+                        <span class="item-count">5 articles</span>
+                    </div>
+                </div>
+
+                <!-- Drinks Category -->
+                <div class="category-card glass-effect" data-category="drinks">
+                    <div class="category-content">
+                        <h3>Boissons / مشروبات</h3>
+                        <p>Boissons rafraichissantes<br>مشروبات منعشة</p>
+                        <span class="item-count">4 articles</span>
+                    </div>
+                </div>
+
+                <!-- Desserts Category -->
+                <div class="category-card glass-effect" data-category="desserts">
+                    <div class="category-content">
+                        <h3>Desserts / حلويات</h3>
+                        <p>Douceurs sucrees pour finir<br>حلويات لذيذة للختام</p>
+                        <span class="item-count">3 articles</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <div class="footer-glass glass-effect">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>El Firma</h3>
+                    <p>Restauration rapide delicieuse preparee avec amour et des ingredients frais depuis 2010.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>123 Rue de la Nourriture, Ville</p>
+                    <p>Telephone: (555) 123-4567</p>
+                    <p>Email: info@elfirma.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horaires</h3>
+                    <p>Lun-Ven: 10H - 22H</p>
+                    <p>Sam-Dim: 11H - 23H</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Suivez-nous</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-btn glass-mini">Facebook</a>
+                        <a href="#" class="social-btn glass-mini">Instagram</a>
+                        <a href="#" class="social-btn glass-mini">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>2024 El Firma. Tous droits reserves.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ITEMS MODAL (Shows items in a category) -->
+    <div class="items-modal" id="itemsModal">
+        <div class="modal-backdrop"></div>
+        <div class="items-modal-content glass-effect">
+            <button class="modal-close" id="itemsModalClose">&times;</button>
+            <div class="items-modal-header">
+                <h2 id="categoryTitle">Nom de la Categorie</h2>
+                <p id="categorySubtitle">Consultez nos delicieux plats</p>
+            </div>
+            <div class="items-list" id="itemsList">
+                <!-- Items will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

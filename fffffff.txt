@@ -1,0 +1,1331 @@
+html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Firma Fast Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+    <!-- Theme Switch Button -->
+    <button class="theme-toggle" id="themeToggle">Switch Theme</button>
+
+    <!-- Background overlay -->
+    <div class="background-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-container">
+                    <svg class="logo-svg" width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Outer circle -->
+                        <circle cx="25" cy="25" r="23" fill="none" stroke="#ff7a00" stroke-width="2"/>
+                        <!-- Inner design - Fork and Knife -->
+                        <path d="M 18 12 L 18 38" stroke="#ff7a00" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M 15 12 L 15 22" stroke="#ff7a00" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M 21 12 L 21 22" stroke="#ff7a00" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M 32 12 L 32 38" stroke="#ff7a00" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M 28 12 L 36 12 L 32 20 Z" fill="#ff7a00"/>
+                        <!-- Decorative stars -->
+                        <circle cx="25" cy="8" r="1.5" fill="#ff9a3d"/>
+                        <circle cx="42" cy="25" r="1.5" fill="#ff9a3d"/>
+                    </svg>
+                </div>
+                <span class="logo-text">El Firma</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="menu-filter active" data-category="all">Home</a></li>
+                <li><a href="#menu" class="menu-filter" data-category="all">All Menu</a></li>
+                <li><a href="#pizza" class="menu-filter" data-category="pizza">Pizza</a></li>
+                <li><a href="#sandwiches" class="menu-filter" data-category="sandwiches">Sandwiches</a></li>
+                <li><a href="#tacos" class="menu-filter" data-category="tacos">Tacos</a></li>
+                <li><a href="#burgers" class="menu-filter" data-category="burgers">Burgers</a></li>
+            </ul>
+            <div class="search-icon">🔍</div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Glass Card -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            
+            <!-- Glass Card Container -->
+            <div class="glass-card">
+                
+                <!-- Left Content -->
+                <div class="hero-content">
+                    <p class="category">Delicious & Fast</p>
+                    <h1 class="hero-title">Fresh, Hot & Made To Love!</h1>
+                    
+                    <div class="meal-info">
+                        <div class="info-item">
+                            <span class="icon">👥</span>
+                            <div class="info-text">
+                                <span class="label">servings</span>
+                                <span class="value">1</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">⏱️</span>
+                            <div class="info-text">
+                                <span class="label">ready in</span>
+                                <span class="value">10 m</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">🔥</span>
+                            <div class="info-text">
+                                <span class="label">calories</span>
+                                <span class="value">650</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="order-now-btn">Order Now</button>
+
+                    <div class="pagination">
+                        <span class="page-dot"></span>
+                        <span class="page-dot active"></span>
+                        <span class="page-number">05</span>
+                        <button class="nav-arrow">Next ›</button>
+                    </div>
+                </div>
+
+                <!-- Right Image -->
+                <div class="hero-image">
+                    <div class="food-bowl">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=600&fit=crop" alt="Delicious Burger" class="food-img">
+                    </div>
+                    <!-- Floating garnishes -->
+                    <div class="garnish garnish-1">🍅</div>
+                    <div class="garnish garnish-2">🧀</div>
+                    <div class="garnish garnish-3">🥬</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="menu-container">
+            <h2 id="menu-title">Our Menu</h2>
+            
+            <div class="menu-grid" id="menuGrid">
+                
+                <!-- BURGERS -->
+                <div class="menu-card" data-category="burgers">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop" alt="Classic Burger">
+                    </div>
+                    <div class="card-content">
+                        <h3>Classic Burger</h3>
+                        <p>Beef patty, lettuce, tomato, cheese, special sauce</p>
+                        <div class="card-footer">
+                            <span class="price">450 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="burgers">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" alt="Double Burger">
+                    </div>
+                    <div class="card-content">
+                        <h3>Double Burger</h3>
+                        <p>Double beef patty, cheddar cheese, bacon, BBQ sauce</p>
+                        <div class="card-footer">
+                            <span class="price">650 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="burgers">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&h=300&fit=crop" alt="Cheese Burger">
+                    </div>
+                    <div class="card-content">
+                        <h3>Cheese Burger</h3>
+                        <p>Premium beef, triple cheese, crispy onions</p>
+                        <div class="card-footer">
+                            <span class="price">500 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="burgers">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400&h=300&fit=crop" alt="Chicken Burger">
+                    </div>
+                    <div class="card-content">
+                        <h3>Chicken Burger</h3>
+                        <p>Crispy chicken, lettuce, mayo, pickles</p>
+                        <div class="card-footer">
+                            <span class="price">420 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SANDWICHES -->
+                <div class="menu-card" data-category="sandwiches">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400&h=300&fit=crop" alt="Chicken Sandwich">
+                    </div>
+                    <div class="card-content">
+                        <h3>Chicken Sandwich</h3>
+                        <p>Grilled chicken breast, lettuce, mayo, fresh bread</p>
+                        <div class="card-footer">
+                            <span class="price">400 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="sandwiches">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1509722747041-616f39b57569?w=400&h=300&fit=crop" alt="Club Sandwich">
+                    </div>
+                    <div class="card-content">
+                        <h3>Club Sandwich</h3>
+                        <p>Triple decker with chicken, bacon, egg, vegetables</p>
+                        <div class="card-footer">
+                            <span class="price">550 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="sandwiches">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1619740455993-8b0cf8a2e9d9?w=400&h=300&fit=crop" alt="Steak Sandwich">
+                    </div>
+                    <div class="card-content">
+                        <h3>Steak Sandwich</h3>
+                        <p>Grilled steak, caramelized onions, cheese, special sauce</p>
+                        <div class="card-footer">
+                            <span class="price">600 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="sandwiches">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=400&h=300&fit=crop" alt="Tuna Sandwich">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tuna Sandwich</h3>
+                        <p>Fresh tuna, mayo, lettuce, tomatoes, cucumber</p>
+                        <div class="card-footer">
+                            <span class="price">380 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="sandwiches">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1621852004158-f3bc188ace2d?w=400&h=300&fit=crop" alt="Veggie Sandwich">
+                    </div>
+                    <div class="card-content">
+                        <h3>Veggie Sandwich</h3>
+                        <p>Grilled vegetables, hummus, fresh greens</p>
+                        <div class="card-footer">
+                            <span class="price">320 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PIZZA -->
+                <div class="menu-card" data-category="pizza">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop" alt="Margherita Pizza">
+                    </div>
+                    <div class="card-content">
+                        <h3>Margherita Pizza</h3>
+                        <p>Tomato sauce, mozzarella, fresh basil</p>
+                        <div class="card-footer">
+                            <span class="price">800 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="pizza">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=300&fit=crop" alt="Pepperoni Pizza">
+                    </div>
+                    <div class="card-content">
+                        <h3>Pepperoni Pizza</h3>
+                        <p>Pepperoni, mozzarella, tomato sauce</p>
+                        <div class="card-footer">
+                            <span class="price">900 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="pizza">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" alt="BBQ Chicken Pizza">
+                    </div>
+                    <div class="card-content">
+                        <h3>BBQ Chicken Pizza</h3>
+                        <p>Grilled chicken, BBQ sauce, onions, mozzarella</p>
+                        <div class="card-footer">
+                            <span class="price">950 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="pizza">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=400&h=300&fit=crop" alt="Vegetarian Pizza">
+                    </div>
+                    <div class="card-content">
+                        <h3>Vegetarian Pizza</h3>
+                        <p>Mushrooms, peppers, olives, onions, tomatoes</p>
+                        <div class="card-footer">
+                            <span class="price">850 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="pizza">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&h=300&fit=crop" alt="Four Cheese Pizza">
+                    </div>
+                    <div class="card-content">
+                        <h3>Four Cheese Pizza</h3>
+                        <p>Mozzarella, parmesan, gorgonzola, cheddar</p>
+                        <div class="card-footer">
+                            <span class="price">1000 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="pizza">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=400&h=300&fit=crop" alt="Hawaiian Pizza">
+                    </div>
+                    <div class="card-content">
+                        <h3>Hawaiian Pizza</h3>
+                        <p>Ham, pineapple, mozzarella, tomato sauce</p>
+                        <div class="card-footer">
+                            <span class="price">920 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TACOS -->
+                <div class="menu-card" data-category="tacos">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&h=300&fit=crop" alt="Beef Tacos">
+                    </div>
+                    <div class="card-content">
+                        <h3>Beef Tacos</h3>
+                        <p>Seasoned beef, lettuce, cheese, salsa, sour cream</p>
+                        <div class="card-footer">
+                            <span class="price">500 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="tacos">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=400&h=300&fit=crop" alt="Chicken Tacos">
+                    </div>
+                    <div class="card-content">
+                        <h3>Chicken Tacos</h3>
+                        <p>Grilled chicken, guacamole, pico de gallo</p>
+                        <div class="card-footer">
+                            <span class="price">450 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="tacos">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?w=400&h=300&fit=crop" alt="Fish Tacos">
+                    </div>
+                    <div class="card-content">
+                        <h3>Fish Tacos</h3>
+                        <p>Grilled fish, cabbage slaw, chipotle mayo</p>
+                        <div class="card-footer">
+                            <span class="price">520 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="tacos">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?w=400&h=300&fit=crop" alt="Veggie Tacos">
+                    </div>
+                    <div class="card-content">
+                        <h3>Veggie Tacos</h3>
+                        <p>Black beans, corn, peppers, avocado, cilantro</p>
+                        <div class="card-footer">
+                            <span class="price">400 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDES -->
+                <div class="menu-card" data-category="sides">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?w=400&h=300&fit=crop" alt="French Fries">
+                    </div>
+                    <div class="card-content">
+                        <h3>French Fries</h3>
+                        <p>Crispy golden fries with ketchup</p>
+                        <div class="card-footer">
+                            <span class="price">200 DA</span>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Info Section -->
+    <section class="info-section">
+        <div class="info-container">
+            <div class="info-glass-card">
+                <div class="info-icon">🚚</div>
+                <h2>Fast Delivery</h2>
+                <p>Hot and fresh food delivered to your door in 30 minutes or less!</p>
+                <button class="delivery-btn">Order Delivery</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>📞 0555 555 555</p>
+                <p>📍 City Center, Constantine</p>
+                <p>📧 info@elfirma.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>Every Day: 10:00 - 02:00</p>
+                <p>Friday & Saturday: 10:00 - 04:00</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 El Firma Fast Food. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JS for Theme Switch and Menu Filter -->
+    <script src="script.js"></script>
+</body>
+</html>  
+
+
+
+
+css: 
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY & BACKGROUND */
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #000;
+    color: #ff7a00;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    transition: all 0.5s ease;
+}
+
+/* Background with blur effect */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1920&h=1080&fit=crop'),
+        linear-gradient(45deg, #0a0a0a 0%, #1a1a1a 100%);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    filter: blur(8px) brightness(0.3);
+    z-index: -2;
+    transition: all 0.5s ease;
+}
+
+/* Dark overlay */
+.background-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(26, 13, 5, 0.8) 100%);
+    z-index: -1;
+    transition: all 0.5s ease;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    background: rgba(10, 10, 10, 0.4);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 122, 0, 0.1);
+    transition: all 0.5s ease;
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #fff;
+    transition: all 0.5s ease;
+}
+
+/* El Firma Logo Container */
+.logo-container {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-svg {
+    transition: all 0.3s ease;
+}
+
+.logo:hover .logo-svg {
+    transform: rotate(10deg) scale(1.1);
+}
+
+.logo-text {
+    font-family: 'Georgia', serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 2px 10px rgba(255, 122, 0, 0.5);
+    letter-spacing: 1px;
+}
+
+.logo-icon {
+    font-size: 28px;
+    background: rgba(255, 122, 0, 0.1);
+    padding: 8px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 122, 0, 0.3);
+    transition: all 0.5s ease;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-menu a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    position: relative;
+    font-weight: 500;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #fff;
+}
+
+.nav-menu a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #ff7a00;
+}
+
+.search-icon {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.search-icon:hover {
+    color: #ff7a00;
+    transform: scale(1.1);
+}
+
+/* HERO SECTION */
+.hero-section {
+    padding: 60px 50px;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* GLASS CARD */
+.glass-card {
+    background: rgba(20, 20, 20, 0.35);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border-radius: 45px;
+    padding: 60px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    transition: all 0.5s ease;
+}
+
+/* LEFT CONTENT */
+.hero-content {
+    position: relative;
+}
+
+.category {
+    color: rgba(255, 179, 71, 0.8);
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.hero-title {
+    font-size: 46px;
+    line-height: 1.15;
+    color: #fff;
+    margin-bottom: 40px;
+    font-weight: 600;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.meal-info {
+    display: flex;
+    gap: 35px;
+    margin-bottom: 40px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-item .icon {
+    font-size: 24px;
+    opacity: 0.8;
+}
+
+.info-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-text .label {
+    color: rgba(255, 179, 71, 0.7);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-text .value {
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.order-now-btn {
+    background: #ff7a00;
+    color: #000;
+    border: none;
+    padding: 18px 50px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 28px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(255, 122, 0, 0.3);
+}
+
+.order-now-btn:hover {
+    background: #ff9a3d;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 35px rgba(255, 122, 0, 0.4);
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 45px;
+}
+
+.page-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 122, 0, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.page-dot:hover {
+    background: rgba(255, 122, 0, 0.5);
+}
+
+.page-dot.active {
+    background: #ff7a00;
+    width: 32px;
+    border-radius: 4px;
+}
+
+.page-number {
+    color: rgba(255, 179, 71, 0.7);
+    font-size: 14px;
+    margin-left: auto;
+    font-weight: 500;
+}
+
+.nav-arrow {
+    background: transparent;
+    border: 1px solid rgba(255, 122, 0, 0.3);
+    color: rgba(255, 179, 71, 0.8);
+    padding: 8px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.nav-arrow:hover {
+    background: rgba(255, 122, 0, 0.15);
+    border-color: #ff7a00;
+    color: #ff7a00;
+}
+
+/* RIGHT IMAGE */
+.hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.food-bowl {
+    position: relative;
+    width: 550px;
+    height: 550px;
+}
+
+.food-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 
+        0 20px 60px rgba(0, 0, 0, 0.4),
+        0 0 0 12px rgba(139, 69, 19, 0.3),
+        inset 0 -20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Floating garnishes */
+.garnish {
+    position: absolute;
+    font-size: 55px;
+    animation: float 3.5s ease-in-out infinite;
+    filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.3));
+}
+
+.garnish-1 {
+    top: 8%;
+    right: -8%;
+    animation-delay: 0s;
+}
+
+.garnish-2 {
+    bottom: 18%;
+    left: -10%;
+    animation-delay: 1.2s;
+    font-size: 45px;
+}
+
+.garnish-3 {
+    top: 50%;
+    right: -5%;
+    animation-delay: 2.4s;
+    font-size: 40px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-25px) rotate(8deg);
+    }
+}
+
+/* MENU SECTION */
+.menu-section {
+    padding: 80px 50px;
+}
+
+.menu-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.menu-section h2 {
+    color: #fff;
+    font-size: 46px;
+    text-align: center;
+    margin-bottom: 70px;
+    position: relative;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.menu-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #ff7a00, transparent);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+}
+
+.menu-card {
+    background: rgba(20, 20, 20, 0.35);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 28px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.4s ease;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.menu-card:hover {
+    transform: translateY(-12px);
+    border-color: rgba(255, 122, 0, 0.3);
+    box-shadow: 0 20px 50px rgba(255, 122, 0, 0.25);
+}
+
+.card-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card-image::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    background: linear-gradient(to top, rgba(20, 20, 20, 0.8), transparent);
+    pointer-events: none;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.menu-card:hover .card-image img {
+    transform: scale(1.12);
+}
+
+.card-content {
+    padding: 28px;
+}
+
+.card-content h3 {
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.card-content p {
+    color: rgba(255, 179, 71, 0.75);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ff7a00;
+    text-shadow: 0 2px 8px rgba(255, 122, 0, 0.3);
+}
+
+.order-btn {
+    background: transparent;
+    border: 2px solid #ff7a00;
+    color: #ff7a00;
+    padding: 10px 24px;
+    border-radius: 24px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.order-btn:hover {
+    background: #ff7a00;
+    color: #000;
+    box-shadow: 0 8px 20px rgba(255, 122, 0, 0.3);
+}
+
+/* INFO SECTION */
+.info-section {
+    padding: 80px 50px;
+}
+
+.info-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.info-glass-card {
+    background: rgba(20, 20, 20, 0.35);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    padding: 70px 60px;
+    border-radius: 40px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.info-icon {
+    font-size: 75px;
+    margin-bottom: 30px;
+}
+
+.info-glass-card h2 {
+    color: #fff;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.info-glass-card p {
+    color: rgba(255, 179, 71, 0.8);
+    font-size: 17px;
+    max-width: 650px;
+    margin: 0 auto 45px;
+    line-height: 1.75;
+}
+
+.delivery-btn {
+    background: #ff7a00;
+    color: #000;
+    border: none;
+    padding: 18px 50px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(255, 122, 0, 0.3);
+}
+
+.delivery-btn:hover {
+    background: #ff9a3d;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(255, 122, 0, 0.4);
+}
+
+/* FOOTER */
+footer {
+    background: rgba(10, 10, 10, 0.6);
+    backdrop-filter: blur(15px);
+    padding: 60px 50px 30px;
+    margin-top: 80px;
+    border-top: 1px solid rgba(255, 122, 0, 0.1);
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.footer-section h3 {
+    color: #ff7a00;
+    font-size: 21px;
+    margin-bottom: 22px;
+    font-weight: 600;
+}
+
+.footer-section p {
+    color: rgba(255, 179, 71, 0.75);
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    color: rgba(255, 179, 71, 0.75);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 15px;
+}
+
+.social-links a:hover {
+    color: #ff7a00;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 122, 0, 0.1);
+}
+
+.footer-bottom p {
+    color: rgba(255, 179, 71, 0.6);
+    font-size: 14px;
+}
+
+/* MENU CARD HIDE */
+.menu-card.hidden {
+    display: none;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1200px) {
+    .glass-card {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        padding: 50px;
+    }
+    
+    .food-bowl {
+        width: 450px;
+        height: 450px;
+    }
+    
+    .hero-image {
+        order: -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+    }
+    
+    .nav-container {
+        padding: 0 25px;
+    }
+    
+    .hero-section,
+    .menu-section,
+    .info-section {
+        padding: 50px 25px;
+    }
+    
+    .glass-card {
+        padding: 35px 25px;
+        border-radius: 30px;
+    }
+    
+    .hero-title {
+        font-size: 32px;
+    }
+    
+    .meal-info {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+    
+    .menu-section h2,
+    .info-glass-card h2 {
+        font-size: 32px;
+    }
+    
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .food-bowl {
+        width: 350px;
+        height: 350px;
+    }
+    
+    .garnish {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 26px;
+    }
+    
+    .glass-card {
+        padding: 25px 20px;
+    }
+    
+    .info-glass-card {
+        padding: 45px 30px;
+    }
+    
+    .food-bowl {
+        width: 280px;
+        height: 280px;
+    }
+}
+
+/* THEME TOGGLE BUTTON */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 122, 0, 0.8);
+    color: #000;
+    border: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    z-index: 1001;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    background: #ff9a3d;
+    transform: scale(1.05);
+}
+
+/* LIGHT THEME */
+body.light {
+    background-color: #fff;
+    color: #ff7a00;
+}
+
+body.light::before {
+    filter: blur(8px) brightness(1);
+}
+
+body.light .background-overlay {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 250, 240, 0.9) 100%);
+}
+
+body.light .navbar,
+body.light footer {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 122, 0, 0.2);
+}
+
+body.light .glass-card,
+body.light .menu-card,
+body.light .info-glass-card {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 122, 0, 0.2);
+}
+
+body.light .hero-title,
+body.light h2,
+body.light .card-content h3,
+body.light .info-glass-card h2 {
+    color: #000;
+}
+
+body.light .logo-svg circle,
+body.light .logo-svg path {
+    stroke: #ff7a00;
+}
+
+body.light .logo-svg path[fill] {
+    fill: #ff7a00;
+}
+
+
+
+
+js: 
+// Theme Toggle
+const toggleBtn = document.getElementById('themeToggle');
+const body = document.body;
+
+// Default theme is dark
+body.classList.add('dark');
+
+toggleBtn.addEventListener('click', () => {
+    if (body.classList.contains('dark')) {
+        body.classList.remove('dark');
+        body.classList.add('light');
+        toggleBtn.textContent = 'Dark Theme';
+        toggleBtn.style.backgroundColor = '#ff7a00';
+        toggleBtn.style.color = '#000';
+    } else {
+        body.classList.remove('light');
+        body.classList.add('dark');
+        toggleBtn.textContent = 'Light Theme';
+        toggleBtn.style.backgroundColor = 'rgba(255, 122, 0, 0.8)';
+        toggleBtn.style.color = '#000';
+    }
+});
+
+// Menu Filter System
+const menuFilters = document.querySelectorAll('.menu-filter');
+const menuCards = document.querySelectorAll('.menu-card');
+const menuTitle = document.getElementById('menu-title');
+
+menuFilters.forEach(filter => {
+    filter.addEventListener('click', (e) => {
+        e.preventDefault();
+        
+        // Remove active class from all filters
+        menuFilters.forEach(f => f.classList.remove('active'));
+        
+        // Add active class to clicked filter
+        filter.classList.add('active');
+        
+        // Get category
+        const category = filter.getAttribute('data-category');
+        
+        // Update menu title based on category
+        if (category === 'all') {
+            menuTitle.textContent = 'Our Menu';
+        } else if (category === 'pizza') {
+            menuTitle.textContent = 'Our Pizza Menu';
+        } else if (category === 'sandwiches') {
+            menuTitle.textContent = 'Our Sandwiches Menu';
+        } else if (category === 'tacos') {
+            menuTitle.textContent = 'Our Tacos Menu';
+        } else if (category === 'burgers') {
+            menuTitle.textContent = 'Our Burgers Menu';
+        }
+        
+        // Filter menu cards
+        menuCards.forEach(card => {
+            const cardCategory = card.getAttribute('data-category');
+            
+            if (category === 'all' || cardCategory === category) {
+                card.classList.remove('hidden');
+                // Add animation
+                card.style.animation = 'fadeIn 0.5s ease';
+            } else {
+                card.classList.add('hidden');
+            }
+        });
+        
+        // Scroll to menu section
+        document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+    });
+});
+
+// Add CSS animation
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+`;
+document.head.appendChild(style);
